@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="300" viewBox="0 0 660 300" role="img" aria-labelledby="t d">
+<title id="t">A least-squares residual is orthogonal to the column space</title>
+<desc id="d">In a cross section, a horizontal line is the column space. A data vector ends at b above it. Its projection p lies on the line, with a vertical residual from p to b and a right angle.</desc>
+<rect x="0" y="0" width="660" height="300" rx="14" fill="#ecf5f8"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0l8 4-8 4z" fill="#245b72"/></marker><marker id="b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0l8 4-8 4z" fill="#884d28"/></marker></defs>
+<path d="M80 218H604" stroke="#8ea9b9" stroke-width="3"/>
+<path d="M123 218L413 74 M123 218H413" stroke="#245b72" stroke-width="4" fill="none" marker-end="url(#a)"/>
+<path d="M413 215V77" stroke="#884d28" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#b)"/>
+<path d="M398 218v-15h15" stroke="#396178" stroke-width="2" fill="none"/>
+<g font-family="system-ui,sans-serif" fill="#16374b" font-size="18"><text x="54" y="42" font-weight="bold">Closest point in the column space</text><text x="426" y="79">b</text><text x="428" y="152" fill="#794629">r = b − p</text><text x="412" y="249">p</text><text x="114" y="249">0</text><text x="490" y="246">column space</text></g>
+</svg>

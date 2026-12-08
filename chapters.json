@@ -1,0 +1,112 @@
+[
+  {
+    "file": "chapters/reading-plan.md",
+    "title": "Reading Plan",
+    "part": "Start here"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "01 · Vectors and Matrices",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Solving Linear Equations Ax = b",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · The Four Fundamental Subspaces",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Orthogonality",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Determinants",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Eigenvalues and Eigenvectors",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · The Singular Value Decomposition (SVD)",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · Linear Transformations",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · Linear Algebra in Optimization",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10 · Learning from Data",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/appendix-01.md",
+    "title": "Appendix 1 · The Ranks of AB and A + B",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-02.md",
+    "title": "Appendix 2 · Matrix Factorizations",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-03.md",
+    "title": "Appendix 3 · Counting Parameters in the Basic Factorizations",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-04.md",
+    "title": "Appendix 4 · Codes and Algorithms for Numerical Linear Algebra",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-05.md",
+    "title": "Appendix 5 · The Jordan Form of a Square Matrix",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-06.md",
+    "title": "Appendix 6 · Tensors",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-07.md",
+    "title": "Appendix 7 · The Condition Number of a Matrix Problem",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-08.md",
+    "title": "Appendix 8 · Markov Matrices and Perron-Frobenius",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-09.md",
+    "title": "Appendix 9 · Elimination and Factorization",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-10.md",
+    "title": "Appendix 10 · Computer Graphics",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/bonus-fifth-edition.md",
+    "title": "Bonus · Fifth-edition topics on the author’s website",
+    "part": "Bonus"
+  }
+]
